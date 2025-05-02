@@ -110,7 +110,7 @@ http://localhost:8081/all
 ```
 
 ### 🔁 Atualizar Dados de um Usuário
-Atualiza o nome e/ou e-mail de um usuário existente com base no `userId`.
+Atualiza o `name` e/ou `email` de um usuário existente com base no `userId`.
 
 **Método:** `PUT`  
 **Endpoint:** `/update/{userId}`
